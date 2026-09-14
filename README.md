@@ -229,4 +229,4 @@ All routes are prefixed with `/api`.
 
 ---
 
-*Built with ❤️ using the MERN stack.*
+
