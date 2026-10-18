@@ -85,10 +85,12 @@ function AppContent({ socket, connected }) {
   }
 
   return (
-    <div className="relative w-full min-h-screen overflow-x-hidden">
+    <div className="relative w-full min-h-screen">
       {/* Background Animated Orbs */}
-      <div className="bg-orb bg-orb-1" />
-      <div className="bg-orb bg-orb-2" />
+      <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
+        <div className="bg-orb bg-orb-1" />
+        <div className="bg-orb bg-orb-2" />
+      </div>
 
       <div className="min-h-screen flex flex-col relative z-10">
         <Toast />

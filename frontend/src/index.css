@@ -8,8 +8,17 @@
     --muted: #94a3b8;
   }
   
-  html, body, #root {
-    @apply h-full w-full bg-background text-gray-100 font-sans antialiased overflow-x-hidden;
+  html {
+    @apply bg-background text-gray-100 font-sans antialiased;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply min-h-screen w-full bg-background text-gray-100 font-sans antialiased;
+  }
+
+  #root {
+    @apply min-h-screen w-full flex flex-col;
   }
 }
 

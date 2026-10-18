@@ -69,7 +69,7 @@ export default function AdminPortal() {
           min-height: 100vh;
           background: #080810;
           position: relative;
-          overflow-x: hidden;
+          overflow-x: clip;
           font-family: 'Inter', 'Segoe UI', sans-serif;
         }
         .admin-bg-1 {
